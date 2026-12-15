@@ -1,0 +1,28 @@
+# Dead Ends
+
+This folder documents approaches I considered during the project but decided not to continue with.
+
+## 1. Original Revolut Proposal
+
+I originally wanted to base my project on Revolut. However, after receiving feedback from my lecturer, I realised that using fictional data about a real company could be misleading. I decided to create Avenora Bank instead.
+
+## 2. Rejected Kaggle Dataset
+
+I initially considered an employee performance dataset from Kaggle. Although it contained a large number of records, it did not include financial crime investigations, case complexity or quality assurance results. I decided to generate a synthetic dataset that was more relevant to my research question.
+
+## 3. Original RiskVoice Design
+
+The original application contained the main features but was too basic for what I wanted to achieve. I decided to improve its appearance and usability while keeping the main purpose of the application the same.
+
+## 4. Failed Application Tests
+
+During testing, issues were identified with the performance calculator's rounding and the dashboard's dark mode. These issues were corrected before the final version.
+
+## What I Learned
+
+Not every initial idea was suitable for the project. Reviewing feedback, questioning AI suggestions and checking my work helped me make better decisions throughout the project.
+
+- Revolut proposal: Evidence - original proposal and lecturer feedback.
+- Rejected Kaggle dataset: Evidence - relevant conversation in ai-log/.
+- Original RiskVoice design: Evidence - application development conversation in ai-log/.
+- Failed application tests: Evidence - tests/test-log.md.
