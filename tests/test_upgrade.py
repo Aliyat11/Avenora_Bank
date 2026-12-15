@@ -1,0 +1,9 @@
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+r=Path(__file__).resolve().parents[1]; results=[]
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',args=['--no-sandbox']); page=b.new_page(viewport={'width':1280,'height':900});page.set_content((r/'index.html').read_text());page.screenshot(path=str(r/'tests/landing.png'));page.click('.theme');results.append(('Landing dark mode',page.locator('html').get_attribute('data-theme')=='dark'));page.screenshot(path=str(r/'tests/landing-dark.png'));page=b.new_page(viewport={'width':1280,'height':900});page.set_content((r/'app.html').read_text().replace("(location.protocol==='file:' ?","(true ?"));page.locator('#hiddenMetric .hidden-rate').wait_for();
+ if page.locator('html').get_attribute('data-theme')!='dark':page.click('.theme')
+ results.append(('Dashboard dark mode',page.locator('html').get_attribute('data-theme')=='dark'));page.screenshot(path=str(r/'tests/dashboard-dark.png'));page.click('[data-tab=employee]');results.append(('Training and analyst-month evidence','51.36%' in page.locator('#monthly').inner_text() and '11.51%' in page.locator('#training').inner_text()));page.click('[data-tab=evidence]');page.select_option('#eGroup','All|Junior|1');results.append(('Evidence group counts','802' in page.locator('#eDetail').inner_text() and '6,665' in page.locator('#eDetail').inner_text()));page.set_viewport_size({'width':390,'height':844});page.click('[data-tab=management]');results.append(('Mobile viewport no horizontal overflow',page.evaluate('document.documentElement.scrollWidth <= innerWidth')));b.close()
+print(results)
+with (r/'tests/test-log.md').open('a') as f:f.write('\n## Pro upgrade checks (Chromium set_content)\n'+ '\n'.join('- '+n+': '+('PASS' if v else 'FAIL') for n,v in results)+'\n')
