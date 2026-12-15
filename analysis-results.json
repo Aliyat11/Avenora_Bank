@@ -1,0 +1,182 @@
+{
+  "case_count": 100000,
+  "hidden": {
+    "failed": 802,
+    "assessed": 6665,
+    "analysts": 76,
+    "rate_pct": 12.033,
+    "eligible_cases": 33261,
+    "coverage_pct": 20.0385
+  },
+  "junior_by_target": [
+    {
+      "target_met": 0,
+      "failed": 324,
+      "assessed": 3685,
+      "analysts": 76,
+      "rate_pct": 8.7924
+    },
+    {
+      "target_met": 1,
+      "failed": 802,
+      "assessed": 6665,
+      "analysts": 76,
+      "rate_pct": 12.033
+    }
+  ],
+  "junior_by_overtime": [
+    {
+      "high_ot": false,
+      "failed": 695,
+      "assessed": 7246,
+      "analysts": 76,
+      "rate_pct": 9.5915
+    },
+    {
+      "high_ot": true,
+      "failed": 431,
+      "assessed": 3104,
+      "analysts": 76,
+      "rate_pct": 13.8853
+    }
+  ],
+  "junior_target_overtime": [
+    {
+      "target_met": "0",
+      "high_ot": "False",
+      "failed": 323,
+      "assessed": 3673,
+      "analysts": 76,
+      "rate_pct": 8.7939
+    },
+    {
+      "target_met": "0",
+      "high_ot": "True",
+      "failed": 1,
+      "assessed": 12,
+      "analysts": 5,
+      "rate_pct": 8.3333
+    },
+    {
+      "target_met": "1",
+      "high_ot": "False",
+      "failed": 372,
+      "assessed": 3573,
+      "analysts": 76,
+      "rate_pct": 10.4114
+    },
+    {
+      "target_met": "1",
+      "high_ot": "True",
+      "failed": 430,
+      "assessed": 3092,
+      "analysts": 76,
+      "rate_pct": 13.9069
+    }
+  ],
+  "junior_by_complexity": [
+    {
+      "complexity": "High",
+      "failed": 327,
+      "assessed": 2038,
+      "analysts": 76,
+      "rate_pct": 16.0451
+    },
+    {
+      "complexity": "Low",
+      "failed": 398,
+      "assessed": 4749,
+      "analysts": 76,
+      "rate_pct": 8.3807
+    },
+    {
+      "complexity": "Medium",
+      "failed": 401,
+      "assessed": 3563,
+      "analysts": 76,
+      "rate_pct": 11.2546
+    }
+  ],
+  "junior_target_complexity": [
+    {
+      "target_met": "0",
+      "complexity": "High",
+      "failed": 97,
+      "assessed": 725,
+      "analysts": 76,
+      "rate_pct": 13.3793
+    },
+    {
+      "target_met": "0",
+      "complexity": "Low",
+      "failed": 106,
+      "assessed": 1680,
+      "analysts": 76,
+      "rate_pct": 6.3095
+    },
+    {
+      "target_met": "0",
+      "complexity": "Medium",
+      "failed": 121,
+      "assessed": 1280,
+      "analysts": 75,
+      "rate_pct": 9.4531
+    },
+    {
+      "target_met": "1",
+      "complexity": "High",
+      "failed": 230,
+      "assessed": 1313,
+      "analysts": 76,
+      "rate_pct": 17.5171
+    },
+    {
+      "target_met": "1",
+      "complexity": "Low",
+      "failed": 292,
+      "assessed": 3069,
+      "analysts": 76,
+      "rate_pct": 9.5145
+    },
+    {
+      "target_met": "1",
+      "complexity": "Medium",
+      "failed": 280,
+      "assessed": 2283,
+      "analysts": 76,
+      "rate_pct": 12.2646
+    }
+  ],
+  "junior_month_complexity": [
+    {
+      "band": "<=1.8",
+      "met": 848,
+      "months": 1651,
+      "analysts": 76,
+      "rate_pct": 51.3628
+    },
+    {
+      "band": ">1.8",
+      "met": 448,
+      "months": 953,
+      "analysts": 76,
+      "rate_pct": 47.0094
+    }
+  ],
+  "junior_by_training": [
+    {
+      "training_band": "0-5",
+      "failed": 545,
+      "assessed": 4736,
+      "analysts": 76,
+      "rate_pct": 11.5076
+    },
+    {
+      "training_band": "6-12",
+      "failed": 555,
+      "assessed": 5367,
+      "analysts": 76,
+      "rate_pct": 10.341
+    }
+  ]
+}
