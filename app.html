@@ -1,0 +1,728 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RiskVoice | Avenora Bank</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5fa;color:#242039;font:15px system-ui,sans-serif}header{background:#27164b;color:white;padding:22px 5%;display:flex;justify-content:space-between;align-items:center;gap:12px}header b{font-size:25px}header small{color:#d9c9ff}nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 5%;background:white;border-bottom:1px solid #e6e1ef}button,a.cta{border:0;border-radius:9px;padding:11px 15px;background:#eee9f9;color:#43277a;font:inherit;font-weight:650;cursor:pointer;text-decoration:none}button.active,button.primary,a.cta{background:#6840b5;color:white}main{max-width:1120px;margin:auto;padding:28px 20px}h1{font-size:30px;margin:0 0 8px}h2{font-size:19px}p{line-height:1.55}small,.muted{color:#655e78}.panel,.metric{background:white;border:1px solid #e6e1ef;border-radius:15px;padding:20px;margin:14px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.metric{margin:0}.metric strong{display:block;font-size:30px;color:#5933a0;margin:8px 0}.hero{background:#eee7fc;border-left:5px solid #6840b5}.filters{display:flex;flex-wrap:wrap;gap:15px}label{display:block;font-weight:600}select,input,textarea{display:block;margin:7px 0 12px;padding:10px;border:1px solid #c8bfd9;border-radius:7px;font:inherit;max-width:100%;background:white;color:#242039}textarea{width:100%}.bar{height:12px;background:#eee9f9;border-radius:8px;overflow:hidden}.bar i{display:block;height:100%;background:#8054cc}footer{padding:20px;text-align:center;color:#655e78}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:10px;border-bottom:1px solid #eee}section[hidden]{display:none}.notice{font-size:13px;color:#655e78}button:focus-visible,a:focus-visible{outline:3px solid #b69af7;outline-offset:3px}
+
+:root{color-scheme:light;--bg:#f4f3fc;--surface:#fff;--ink:#221c3b;--muted:#625c77;--line:#e4def1;--accent:#693bd2;--soft:#eee7ff;--hero:#e9e2ff;--teal:#007e83;--pink:#b82d81}html[data-theme=dark]{color-scheme:dark;--bg:#100e20;--surface:#1d1932;--ink:#f4efff;--muted:#c0b7d8;--line:#38304f;--accent:#c0a3ff;--soft:#332451;--hero:#30234f;--teal:#65e4d7;--pink:#f5a1d5}body{background:var(--bg);color:var(--ink);font-family:system-ui,sans-serif;margin:0}header{background:linear-gradient(115deg,#241345,#5131a0 60%,#086d83);padding:18px 5%;color:white;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.brand{display:inline-flex;align-items:center;gap:12px;color:inherit;text-decoration:none;font-size:19px;font-weight:800;letter-spacing:1.5px}.brand b{font-weight:400}.brand small{display:block;font-size:9px;letter-spacing:2px;color:#d9d3ef}.mark{width:48px;height:48px;display:inline-block}.mark svg{width:100%;height:100%}nav{background:var(--surface);border-color:var(--line);position:sticky;top:0;z-index:5;box-shadow:0 5px 20px #2114470a}button,a.cta{background:var(--soft);color:var(--accent);border-radius:12px}button.primary,button.active,a.cta{background:#6940cc;color:white}button:hover,a.cta:hover{filter:brightness(1.08)}.panel,.metric{background:var(--surface);border-color:var(--line);box-shadow:0 8px 26px #32205b0b;border-radius:20px}.metric{border-top:4px solid #8b5cf6}.metric:nth-child(2){border-top-color:#ec4899}.metric:nth-child(3){border-top-color:#14b8a6}.metric strong,.hidden-rate{color:var(--accent)!important}.hero{background:var(--hero);border-left:5px solid #a78bfa}.muted,small,.notice,footer{color:var(--muted)}select,input,textarea{background:var(--surface);color:var(--ink);border-color:var(--line)}.bar{background:var(--soft);height:15px}.bar i{background:linear-gradient(90deg,#8255ed,#d946a7)}td,th{border-color:var(--line)}a{color:var(--accent)}.tablewrap{overflow:auto}table{font-size:14px}.tag{display:inline-block;padding:6px 12px;border-radius:30px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:700}.quote{border-left:4px solid #14b8a6;padding:10px 16px;background:var(--soft);border-radius:10px}.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.split>*{min-width:0}.theme{background:#ffffff22;color:white;border:1px solid #ffffff55}.delta{color:var(--pink);font-weight:750}.mini{font-size:13px}.chartrow{margin:12px 0}.chartrow .bar i{background:linear-gradient(90deg,#0d9488,#22d3ee)}.download{display:inline-block;margin:5px;padding:8px 12px;border:1px solid var(--line);border-radius:9px;text-decoration:none}h1{letter-spacing:-1px}button:focus-visible,a:focus-visible{outline:3px solid #14b8a6;outline-offset:3px}@media(max-width:600px){header{padding:14px}nav{position:static;padding:10px}main{padding:16px}h1{font-size:25px}.metric strong{font-size:25px}}
+</style><header><a class="brand" href="index.html"><span class="mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="#211447"/><path d="M12 47 30 12h5l18 35H42l-9-19-9 19Z" fill="url(#g)"/><path d="m22 42 21-9 4 8-29 12Z" fill="#f0abfc"/></svg></span><span>AVENORA <b>BANK</b><small>FINANCE WITH FORESIGHT</small></span></a><div><b>RiskVoice</b><br><small>FINANCIAL CRIME INTELLIGENCE</small></div><button class="theme">🌙 Dark mode</button><small>Fictional bank · Synthetic data · Demo only</small></header><nav aria-label="Views"><button data-tab="management" class="active">📊 Management</button><button data-tab="employee">👥 Employee view</button><button data-tab="voice">💬 Speak Up</button><button data-tab="customer">🛡️ Customer protection</button><button data-tab="board">🎯 Board decision</button><button data-tab="evidence">🔎 Evidence lab</button></nav><main><div id="error" role="alert"></div><div class="panel filters" id="filters"><label>Target period<select id="year"><option>All</option><option>2023</option><option>2024</option><option>2025</option></select></label><label>Seniority (management/customer)<select id="senior"><option>All</option><option>Junior</option><option>Mid-level</option><option>Senior</option></select></label><label>Monthly target (management/customer)<select id="target"><option value="All">All</option><option value="1">Met</option><option value="0">Not met</option></select></label></div>
+<section id="management"><h1>Beyond the closure count</h1><p class="muted">A performance target can hide quality issues. Compare the evidence before deciding.</p><div id="hiddenMetric" class="panel hero"></div><div id="overview" class="grid"></div><div class="panel"><h2>Junior analysts · QA failure by target status</h2><div id="compare"></div></div><div class="panel"><h2>📈 Annual investigation volume</h2><p class="muted">All seniorities · full dataset · fixed context, not affected by filters.</p><div id="annual"></div></div><div class="panel"><h2>⚖️ What the target hides</h2><div id="gap"></div></div></section>
+<section id="employee" hidden><h1>Your team's voice matters</h1><p>Team-level evidence, not individual rankings. Year filter applies; this view always shows junior analysts.</p><div id="employeeHidden" class="panel hero"></div><div class="panel"><h2>Target-achieving juniors · overtime</h2><div id="ot"></div></div><div class="panel"><h2>Target-achieving juniors · case complexity</h2><div id="complex"></div></div><div class="panel"><h2>🎓 Training and workload evidence</h2><p>All years · fixed evidence from saved analysis. Training bands exclude missing training values.</p><div id="training"></div><h3>Monthly target achievement by workload complexity</h3><div id="monthly"></div><p class="notice">Unit: analyst-month, not investigation. Workload band uses complexity points per closed case; threshold 1.8.</p></div><div class="quote">SR03 · “I’d feel more comfortable if I could raise concerns with someone outside my immediate team.”</div><button class="primary" data-go="voice">Raise a concern independently</button><p class="notice">SR02: fair assessment; SR03: reporting outside direct management.</p></section>
+<section id="voice" hidden><h1>Speak Up</h1><div class="panel"><p><b>Simulation only.</b> No real reviewer receives messages. Entries remain in this browser; do not enter personal or confidential information.</p><form id="concern"><label>Concern category<select id="category"><option>Workload</option><option>Investigation quality</option><option>Performance targets</option><option>Other</option></select></label><label>Fictional example<textarea id="message" required maxlength="500" placeholder="Describe a fictional concern"></textarea></label><button class="primary">Create demo reference</button></form><p id="receipt" role="status"></p></div><div class="panel"><h2>Track demo concerns</h2><label>Reference<input id="lookup" placeholder="RV-…"></label><button id="track">Check status</button><p id="status" role="status"></p><button id="clear">Clear local demo records</button></div><p>Proposed owner: independent Compliance reviewer, not the line manager. In a real deployment, secure access, retention and anti-retaliation safeguards are required.</p></section>
+<section id="customer" hidden><h1>Customer protection</h1><div id="customerMetrics" class="grid"></div><div class="panel"><h2>48-hour review trigger</h2><p>Review prolonged restrictions; do not automatically release accounts. Provide updates where legally permitted. Historical synthetic durations are not a live queue.</p><p class="notice">SR06 and SR07 · source: investigations.csv · account_restricted = 1; restriction_hours &gt; 48.</p></div></section>
+<section id="board" hidden><h1>Board decision centre</h1><div class="panel hero"><h2>Approve a controlled pilot</h2><p>Do not roll out permanently on synthetic evidence alone. Reverse if actual pilot evidence shows increased backlogs without improved QA pass rates.</p></div><div class="panel"><h2>Illustrative Quality-First score</h2><p>Proposed weights, not validated. Enter hypothetical team-level inputs; this is not an employee rating.</p><label>QA pass rate (%)<input id="quality" type="number" min="0" max="100" value="88"></label><label>Complexity points completed<input id="points" type="number" min="0" value="35"></label><label>Independently assigned points target<input id="goal" type="number" min="1" value="40"></label><label>Independently reviewed appropriate escalation decisions (%)<input id="escalation" type="number" min="0" max="100" value="90"></label><button id="scoreBtn" class="primary">Calculate pilot score</button><h2 id="score" role="status"></h2><p>60% QA + 25% capped points attainment + 15% appropriate decisions (including justified non-escalation). Complexity weights: 1/2/3. Require independent assignment, representative QA, adequate review coverage and monitor case avoidance.</p></div></section>
+<section id="evidence" hidden><h1>Evidence and methodology</h1><div class="panel"><p>Source: <code>data/investigations.csv</code> (100,000 synthetic cases, 2023–2025); monthly targets are analyst-period values. <code>summary.json</code> is generated by <code>build_summary.py</code>.</p><p>QA failure = failed assessed cases / assessed cases. Coverage = assessed / eligible cases. QA selection is simulated random sampling (~20%). All year filters use target_period. Target met means monthly_cases_closed ≥ monthly_target. Overtime threshold: &gt;20 hours per month. Groups with fewer than three distinct analysts in the eligible, assessed or restricted subsets are suppressed.</p><p>Fictional source record SR02, SR03, SR06, SR07 informs design. No genuine employee or customer records. QA failure is not proof of missed crime. Synthetic associations do not establish causation.</p><h2>📁 Download the evidence</h2><div><a class="download" href="data/investigations.csv" download>100,000 investigations CSV</a><a class="download" href="data/analyst_monthly.csv" download>4,932 analyst-months CSV</a><a class="download" href="data/data-card.md">Data card</a><a class="download" href="data/data-dictionary.md">Data dictionary</a><a class="download" href="data/validation-report.md">Validation report</a><a class="download" href="analysis-results.json" download>Saved analysis results</a><a class="download" href="tests/test-log.md">Test log</a></div><h2>🧪 Evidence explorer</h2><p>Aggregate results only. Select an evidence group to inspect the exact counts used in the dashboard.</p><label>Evidence group<select id="eGroup"></select></label><div id="eDetail"></div><button id="exportEvidence">Export selected aggregate CSV</button><h2>🗣️ Stakeholder evidence</h2><div class="split"><div class="quote"><b>SR02 · Junior analyst</b><p>“Some investigations take much longer than others, but we're still expected to close the same number of cases.”</p>Design response: complexity-aware performance.</div><div class="quote"><b>SR06 · Customer</b><p>“I had bills to pay and couldn't access my money. I just wanted someone to explain what was happening.”</p>Design response: 48-hour review, not automatic release.</div></div><h2>Independent checks</h2><p>IC01: 802 / 6,665 = 12.03%. IC02: 4,932 analyst-month target flags checked, zero mismatches. IC03: A002, January 2023, 16 cases, 3 QA passes, zero failures. See repository evidence screenshots.</p><a href="summary.json">Stored summary JSON</a> · <a href="index.html">Landing page</a></div></section></main><footer>RiskVoice · Academic prototype · Avenora Bank is fictional</footer><script>
+const $=id=>document.getElementById(id), fmt=n=>n.toLocaleString('en-IE'), pct=(a,b)=>b?(100*a/b).toFixed(2)+'%':'Not available';let data;const ANALYSIS={"case_count": 100000, "hidden": {"failed": 802, "assessed": 6665, "analysts": 76, "rate_pct": 12.033, "eligible_cases": 33261, "coverage_pct": 20.0385}, "junior_by_target": [{"target_met": 0, "failed": 324, "assessed": 3685, "analysts": 76, "rate_pct": 8.7924}, {"target_met": 1, "failed": 802, "assessed": 6665, "analysts": 76, "rate_pct": 12.033}], "junior_by_overtime": [{"high_ot": false, "failed": 695, "assessed": 7246, "analysts": 76, "rate_pct": 9.5915}, {"high_ot": true, "failed": 431, "assessed": 3104, "analysts": 76, "rate_pct": 13.8853}], "junior_target_overtime": [{"target_met": "0", "high_ot": "False", "failed": 323, "assessed": 3673, "analysts": 76, "rate_pct": 8.7939}, {"target_met": "0", "high_ot": "True", "failed": 1, "assessed": 12, "analysts": 5, "rate_pct": 8.3333}, {"target_met": "1", "high_ot": "False", "failed": 372, "assessed": 3573, "analysts": 76, "rate_pct": 10.4114}, {"target_met": "1", "high_ot": "True", "failed": 430, "assessed": 3092, "analysts": 76, "rate_pct": 13.9069}], "junior_by_complexity": [{"complexity": "High", "failed": 327, "assessed": 2038, "analysts": 76, "rate_pct": 16.0451}, {"complexity": "Low", "failed": 398, "assessed": 4749, "analysts": 76, "rate_pct": 8.3807}, {"complexity": "Medium", "failed": 401, "assessed": 3563, "analysts": 76, "rate_pct": 11.2546}], "junior_target_complexity": [{"target_met": "0", "complexity": "High", "failed": 97, "assessed": 725, "analysts": 76, "rate_pct": 13.3793}, {"target_met": "0", "complexity": "Low", "failed": 106, "assessed": 1680, "analysts": 76, "rate_pct": 6.3095}, {"target_met": "0", "complexity": "Medium", "failed": 121, "assessed": 1280, "analysts": 75, "rate_pct": 9.4531}, {"target_met": "1", "complexity": "High", "failed": 230, "assessed": 1313, "analysts": 76, "rate_pct": 17.5171}, {"target_met": "1", "complexity": "Low", "failed": 292, "assessed": 3069, "analysts": 76, "rate_pct": 9.5145}, {"target_met": "1", "complexity": "Medium", "failed": 280, "assessed": 2283, "analysts": 76, "rate_pct": 12.2646}], "junior_month_complexity": [{"band": "<=1.8", "met": 848, "months": 1651, "analysts": 76, "rate_pct": 51.3628}, {"band": ">1.8", "met": 448, "months": 953, "analysts": 76, "rate_pct": 47.0094}], "junior_by_training": [{"training_band": "0-5", "failed": 545, "assessed": 4736, "analysts": 76, "rate_pct": 11.5076}, {"training_band": "6-12", "failed": 555, "assessed": 5367, "analysts": 76, "rate_pct": 10.341}]};function evidenceDetail(){let k=$("eGroup").value,g=data.groups[k];$("eDetail").textContent=g?Object.entries(g).map(([k,v])=>k+": "+fmt(v)).join(" · "):"Suppressed";}$("exportEvidence").onclick=()=>{let k=$("eGroup").value,g=data.groups[k];if(!g)return;let url=URL.createObjectURL(new Blob(["group,metric,value\n"+Object.entries(g).map(([n,v])=>k+","+n+","+v).join("\n")],{type:"text/csv"}));let a=document.createElement("a");a.href=url;a.download="riskvoice-aggregate.csv";a.click();URL.revokeObjectURL(url)};
+function metric(label,value,detail=''){return `<div class="metric">${label}<strong>${value}</strong><small>${detail}</small></div>`}function hidden(g){return g?`<h2>Hidden figure · junior analysts meeting monthly targets</h2><div style="font-size:42px;font-weight:750;color:#5933a0" class="hidden-rate">${pct(g.failed,g.assessed)}</div><p>${fmt(g.failed)} failed / ${fmt(g.assessed)} assessed · ${g.people} eligible analysts · QA coverage ${pct(g.assessed,g.cases)} (${fmt(g.assessed)} / ${fmt(g.cases)})</p><small>investigations.csv · target_period: ${$('year').value} · seniority = Junior · target_met = 1 · qa_selected = 1 for rate; random simulated QA selection.</small>`:'Suppressed: insufficient group size.'}function bars(groups){return Object.entries(groups).map(([k,g])=>g?`<p><b>${k}</b> · ${pct(g.failed,g.assessed)} (${g.failed}/${g.assessed}) · ${g.people} eligible analysts</p><div class="bar"><i style="width:${g.assessed?100*g.failed/g.assessed:0}%"></i></div>`:`<p>${k}: suppressed</p>`).join('')}
+function render(){if(!data)return;let y=$('year').value,g=data.groups[[y,$('senior').value,$('target').value].join('|')],h=data.groups[y+'|Junior|1'];$('hiddenMetric').innerHTML=$('employeeHidden').innerHTML=hidden(h);$('overview').innerHTML=g?metric('Investigations',fmt(g.cases),g.people+' eligible analysts')+metric('QA failure',pct(g.failed,g.assessed),g.failed+' / '+g.assessed+' assessed')+metric('QA coverage',pct(g.assessed,g.cases)): 'Suppressed';$('compare').innerHTML=bars({'Target met':h,'Target not met':data.groups[y+'|Junior|0']});$('ot').innerHTML=bars(data.extra[y].overtime);$('complex').innerHTML=bars(data.extra[y].complexity);$('customerMetrics').innerHTML=g?metric('Restricted cases',fmt(g.restricted))+metric('Over 48 hours',fmt(g.over48))+metric('Share over 48 hours',pct(g.over48,g.restricted)):'Suppressed';let other=data.groups[y+'|Junior|0'];$('gap').innerHTML=h&&other&&h.assessed&&other.assessed?'<strong class="delta">'+(100*h.failed/h.assessed-100*other.failed/other.assessed).toFixed(2)+' percentage points</strong><p>QA failure rate difference: target-achieving minus non-achieving juniors. Association, not causation.</p>':'Unavailable';$('annual').innerHTML=['2023','2024','2025'].map(k=>{let v=data.groups[k+'|All|All'].cases;return `<div class="chartrow">${k} · <b>${fmt(v)}</b><div class="bar"><i style="width:${v/40000*100}%"></i></div></div>`}).join('');let a=ANALYSIS;$('training').innerHTML=a.junior_by_training.map(x=>`<p>${x.training_band} hours · ${pct(x.failed,x.assessed)} QA failure (${x.failed}/${x.assessed}) · ${x.analysts} analysts</p>`).join('');$('monthly').innerHTML=a.junior_month_complexity.map(x=>`<p>${x.band.replace('<','≤').replace('≤=','≤')} · ${pct(x.met,x.months)} (${x.met}/${x.months} analyst-months) · ${x.analysts} analysts</p>`).join('');if(!$('eGroup').options.length){Object.keys(data.groups).forEach(k=>$('eGroup').add(new Option(k.replaceAll('|',' / '),k)));$('eGroup').onchange=evidenceDetail;evidenceDetail()}}
+function tab(t){document.querySelectorAll('main section').forEach(s=>s.hidden=s.id!==t);document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('active',b.dataset.tab===t);b.setAttribute('aria-pressed',String(b.dataset.tab===t))});$('filters').hidden=!['management','employee','customer'].includes(t);$('filters').style.display=$('filters').hidden?'none':'flex';$('senior').disabled=$('target').disabled=t==='employee'}document.querySelectorAll('[data-tab],[data-go]').forEach(b=>b.onclick=()=>tab(b.dataset.tab||b.dataset.go));['year','senior','target'].forEach(id=>$(id).onchange=render);
+function records(){return JSON.parse(localStorage.getItem('riskvoice-demo')||'{}')} $('concern').onsubmit=e=>{e.preventDefault();try{let r=records(),id='RV-'+crypto.randomUUID().slice(0,8).toUpperCase();r[id]={category:$('category').value,status:'Received (simulated)'};localStorage.setItem('riskvoice-demo',JSON.stringify(r));$('receipt').textContent='Demo reference: '+id;$('lookup').value=id;$('message').value='';$('status').textContent=''}catch(e){$('receipt').textContent='Local storage unavailable; no record saved.'}};$('track').onclick=()=>{try{let r=records()[$('lookup').value.trim().toUpperCase()];$('status').textContent=r?r.status+' · Proposed reviewer: Compliance':'Reference not found'}catch(e){$('status').textContent='Local storage unavailable'}};$('clear').onclick=()=>{localStorage.removeItem('riskvoice-demo');$('status').textContent='Demo records cleared';$('receipt').textContent=''};$('scoreBtn').onclick=()=>{let ids=['quality','points','goal','escalation'],v=ids.map(id=>$(id).valueAsNumber);if(ids.some(id=>!$(id).checkValidity())||v.some(x=>!Number.isFinite(x))){$('score').textContent='Enter valid values within the stated ranges.';return}let [q,p,g,e]=v;$('score').textContent=(Math.round((.6*q+.25*Math.min(100,100*p/g)+.15*e+1e-10)*100)/100).toFixed(2)+' / 100'};
+(location.protocol==='file:' ? Promise.resolve({ok:true,json:()=>Promise.resolve({
+  "groups": {
+    "All|All|All": {
+      "people": 144,
+      "cases": 100000,
+      "assessed": 19843,
+      "failed": 1777,
+      "restricted": 14502,
+      "over48": 8119,
+      "appropriate": 90819,
+      "points": 174909
+    },
+    "All|All|1": {
+      "people": 144,
+      "cases": 56804,
+      "assessed": 11420,
+      "failed": 1193,
+      "restricted": 8246,
+      "over48": 4625,
+      "appropriate": 51437,
+      "points": 99369
+    },
+    "All|All|0": {
+      "people": 144,
+      "cases": 43196,
+      "assessed": 8423,
+      "failed": 584,
+      "restricted": 6256,
+      "over48": 3494,
+      "appropriate": 39382,
+      "points": 75540
+    },
+    "All|Junior|All": {
+      "people": 76,
+      "cases": 52732,
+      "assessed": 10350,
+      "failed": 1126,
+      "restricted": 7587,
+      "over48": 4225,
+      "appropriate": 46432,
+      "points": 92172
+    },
+    "All|Junior|1": {
+      "people": 76,
+      "cases": 33261,
+      "assessed": 6665,
+      "failed": 802,
+      "restricted": 4770,
+      "over48": 2681,
+      "appropriate": 29327,
+      "points": 58181
+    },
+    "All|Junior|0": {
+      "people": 76,
+      "cases": 19471,
+      "assessed": 3685,
+      "failed": 324,
+      "restricted": 2817,
+      "over48": 1544,
+      "appropriate": 17105,
+      "points": 33991
+    },
+    "All|Mid-level|All": {
+      "people": 47,
+      "cases": 32962,
+      "assessed": 6600,
+      "failed": 452,
+      "restricted": 4866,
+      "over48": 2769,
+      "appropriate": 30649,
+      "points": 57731
+    },
+    "All|Mid-level|1": {
+      "people": 47,
+      "cases": 17543,
+      "assessed": 3528,
+      "failed": 287,
+      "restricted": 2609,
+      "over48": 1463,
+      "appropriate": 16338,
+      "points": 30706
+    },
+    "All|Mid-level|0": {
+      "people": 47,
+      "cases": 15419,
+      "assessed": 3072,
+      "failed": 165,
+      "restricted": 2257,
+      "over48": 1306,
+      "appropriate": 14311,
+      "points": 27025
+    },
+    "All|Senior|All": {
+      "people": 21,
+      "cases": 14306,
+      "assessed": 2893,
+      "failed": 199,
+      "restricted": 2049,
+      "over48": 1125,
+      "appropriate": 13738,
+      "points": 25006
+    },
+    "All|Senior|1": {
+      "people": 21,
+      "cases": 6000,
+      "assessed": 1227,
+      "failed": 104,
+      "restricted": 867,
+      "over48": 481,
+      "appropriate": 5772,
+      "points": 10482
+    },
+    "All|Senior|0": {
+      "people": 21,
+      "cases": 8306,
+      "assessed": 1666,
+      "failed": 95,
+      "restricted": 1182,
+      "over48": 644,
+      "appropriate": 7966,
+      "points": 14524
+    },
+    "2023|All|All": {
+      "people": 130,
+      "cases": 30000,
+      "assessed": 5967,
+      "failed": 537,
+      "restricted": 4388,
+      "over48": 2410,
+      "appropriate": 27194,
+      "points": 52379
+    },
+    "2023|All|1": {
+      "people": 130,
+      "cases": 15289,
+      "assessed": 3065,
+      "failed": 325,
+      "restricted": 2257,
+      "over48": 1269,
+      "appropriate": 13810,
+      "points": 26810
+    },
+    "2023|All|0": {
+      "people": 130,
+      "cases": 14711,
+      "assessed": 2902,
+      "failed": 212,
+      "restricted": 2131,
+      "over48": 1141,
+      "appropriate": 13384,
+      "points": 25569
+    },
+    "2023|Junior|All": {
+      "people": 69,
+      "cases": 15881,
+      "assessed": 3101,
+      "failed": 333,
+      "restricted": 2330,
+      "over48": 1288,
+      "appropriate": 13952,
+      "points": 27757
+    },
+    "2023|Junior|1": {
+      "people": 69,
+      "cases": 9068,
+      "assessed": 1815,
+      "failed": 216,
+      "restricted": 1324,
+      "over48": 746,
+      "appropriate": 7981,
+      "points": 15940
+    },
+    "2023|Junior|0": {
+      "people": 69,
+      "cases": 6813,
+      "assessed": 1286,
+      "failed": 117,
+      "restricted": 1006,
+      "over48": 542,
+      "appropriate": 5971,
+      "points": 11817
+    },
+    "2023|Mid-level|All": {
+      "people": 43,
+      "cases": 9979,
+      "assessed": 2031,
+      "failed": 153,
+      "restricted": 1484,
+      "over48": 813,
+      "appropriate": 9268,
+      "points": 17429
+    },
+    "2023|Mid-level|1": {
+      "people": 43,
+      "cases": 4659,
+      "assessed": 957,
+      "failed": 91,
+      "restricted": 716,
+      "over48": 405,
+      "appropriate": 4333,
+      "points": 8146
+    },
+    "2023|Mid-level|0": {
+      "people": 43,
+      "cases": 5320,
+      "assessed": 1074,
+      "failed": 62,
+      "restricted": 768,
+      "over48": 408,
+      "appropriate": 4935,
+      "points": 9283
+    },
+    "2023|Senior|All": {
+      "people": 18,
+      "cases": 4140,
+      "assessed": 835,
+      "failed": 51,
+      "restricted": 574,
+      "over48": 309,
+      "appropriate": 3974,
+      "points": 7193
+    },
+    "2023|Senior|1": {
+      "people": 18,
+      "cases": 1562,
+      "assessed": 293,
+      "failed": 18,
+      "restricted": 217,
+      "over48": 118,
+      "appropriate": 1496,
+      "points": 2724
+    },
+    "2023|Senior|0": {
+      "people": 18,
+      "cases": 2578,
+      "assessed": 542,
+      "failed": 33,
+      "restricted": 357,
+      "over48": 191,
+      "appropriate": 2478,
+      "points": 4469
+    },
+    "2024|All|All": {
+      "people": 137,
+      "cases": 33430,
+      "assessed": 6601,
+      "failed": 547,
+      "restricted": 4860,
+      "over48": 2764,
+      "appropriate": 30389,
+      "points": 58431
+    },
+    "2024|All|1": {
+      "people": 137,
+      "cases": 19037,
+      "assessed": 3791,
+      "failed": 383,
+      "restricted": 2739,
+      "over48": 1514,
+      "appropriate": 17222,
+      "points": 33220
+    },
+    "2024|All|0": {
+      "people": 137,
+      "cases": 14393,
+      "assessed": 2810,
+      "failed": 164,
+      "restricted": 2121,
+      "over48": 1250,
+      "appropriate": 13167,
+      "points": 25211
+    },
+    "2024|Junior|All": {
+      "people": 72,
+      "cases": 17476,
+      "assessed": 3437,
+      "failed": 347,
+      "restricted": 2477,
+      "over48": 1388,
+      "appropriate": 15403,
+      "points": 30462
+    },
+    "2024|Junior|1": {
+      "people": 72,
+      "cases": 10974,
+      "assessed": 2190,
+      "failed": 259,
+      "restricted": 1547,
+      "over48": 849,
+      "appropriate": 9652,
+      "points": 19101
+    },
+    "2024|Junior|0": {
+      "people": 72,
+      "cases": 6502,
+      "assessed": 1247,
+      "failed": 88,
+      "restricted": 930,
+      "over48": 539,
+      "appropriate": 5751,
+      "points": 11361
+    },
+    "2024|Mid-level|All": {
+      "people": 45,
+      "cases": 11130,
+      "assessed": 2166,
+      "failed": 136,
+      "restricted": 1682,
+      "over48": 985,
+      "appropriate": 10358,
+      "points": 19514
+    },
+    "2024|Mid-level|1": {
+      "people": 45,
+      "cases": 6126,
+      "assessed": 1172,
+      "failed": 90,
+      "restricted": 917,
+      "over48": 511,
+      "appropriate": 5698,
+      "points": 10730
+    },
+    "2024|Mid-level|0": {
+      "people": 45,
+      "cases": 5004,
+      "assessed": 994,
+      "failed": 46,
+      "restricted": 765,
+      "over48": 474,
+      "appropriate": 4660,
+      "points": 8784
+    },
+    "2024|Senior|All": {
+      "people": 20,
+      "cases": 4824,
+      "assessed": 998,
+      "failed": 64,
+      "restricted": 701,
+      "over48": 391,
+      "appropriate": 4628,
+      "points": 8455
+    },
+    "2024|Senior|1": {
+      "people": 20,
+      "cases": 1937,
+      "assessed": 429,
+      "failed": 34,
+      "restricted": 275,
+      "over48": 154,
+      "appropriate": 1872,
+      "points": 3389
+    },
+    "2024|Senior|0": {
+      "people": 20,
+      "cases": 2887,
+      "assessed": 569,
+      "failed": 30,
+      "restricted": 426,
+      "over48": 237,
+      "appropriate": 2756,
+      "points": 5066
+    },
+    "2025|All|All": {
+      "people": 144,
+      "cases": 36570,
+      "assessed": 7275,
+      "failed": 693,
+      "restricted": 5254,
+      "over48": 2945,
+      "appropriate": 33236,
+      "points": 64099
+    },
+    "2025|All|1": {
+      "people": 144,
+      "cases": 22478,
+      "assessed": 4564,
+      "failed": 485,
+      "restricted": 3250,
+      "over48": 1842,
+      "appropriate": 20405,
+      "points": 39339
+    },
+    "2025|All|0": {
+      "people": 144,
+      "cases": 14092,
+      "assessed": 2711,
+      "failed": 208,
+      "restricted": 2004,
+      "over48": 1103,
+      "appropriate": 12831,
+      "points": 24760
+    },
+    "2025|Junior|All": {
+      "people": 76,
+      "cases": 19375,
+      "assessed": 3812,
+      "failed": 446,
+      "restricted": 2780,
+      "over48": 1549,
+      "appropriate": 17077,
+      "points": 33953
+    },
+    "2025|Junior|1": {
+      "people": 76,
+      "cases": 13219,
+      "assessed": 2660,
+      "failed": 327,
+      "restricted": 1899,
+      "over48": 1086,
+      "appropriate": 11694,
+      "points": 23140
+    },
+    "2025|Junior|0": {
+      "people": 76,
+      "cases": 6156,
+      "assessed": 1152,
+      "failed": 119,
+      "restricted": 881,
+      "over48": 463,
+      "appropriate": 5383,
+      "points": 10813
+    },
+    "2025|Mid-level|All": {
+      "people": 47,
+      "cases": 11853,
+      "assessed": 2403,
+      "failed": 163,
+      "restricted": 1700,
+      "over48": 971,
+      "appropriate": 11023,
+      "points": 20788
+    },
+    "2025|Mid-level|1": {
+      "people": 47,
+      "cases": 6758,
+      "assessed": 1399,
+      "failed": 106,
+      "restricted": 976,
+      "over48": 547,
+      "appropriate": 6307,
+      "points": 11830
+    },
+    "2025|Mid-level|0": {
+      "people": 47,
+      "cases": 5095,
+      "assessed": 1004,
+      "failed": 57,
+      "restricted": 724,
+      "over48": 424,
+      "appropriate": 4716,
+      "points": 8958
+    },
+    "2025|Senior|All": {
+      "people": 21,
+      "cases": 5342,
+      "assessed": 1060,
+      "failed": 84,
+      "restricted": 774,
+      "over48": 425,
+      "appropriate": 5136,
+      "points": 9358
+    },
+    "2025|Senior|1": {
+      "people": 21,
+      "cases": 2501,
+      "assessed": 505,
+      "failed": 52,
+      "restricted": 375,
+      "over48": 209,
+      "appropriate": 2404,
+      "points": 4369
+    },
+    "2025|Senior|0": {
+      "people": 21,
+      "cases": 2841,
+      "assessed": 555,
+      "failed": 32,
+      "restricted": 399,
+      "over48": 216,
+      "appropriate": 2732,
+      "points": 4989
+    }
+  },
+  "extra": {
+    "All": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 76,
+          "cases": 17655,
+          "assessed": 3573,
+          "failed": 372,
+          "restricted": 2439,
+          "over48": 1343,
+          "appropriate": 15510,
+          "points": 30239
+        },
+        "Over 20 hours": {
+          "people": 76,
+          "cases": 15606,
+          "assessed": 3092,
+          "failed": 430,
+          "restricted": 2331,
+          "over48": 1338,
+          "appropriate": 13817,
+          "points": 27942
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 76,
+          "cases": 14967,
+          "assessed": 3069,
+          "failed": 292,
+          "restricted": 713,
+          "over48": 66,
+          "appropriate": 13166,
+          "points": 14967
+        },
+        "Medium": {
+          "people": 76,
+          "cases": 11668,
+          "assessed": 2283,
+          "failed": 280,
+          "restricted": 1735,
+          "over48": 837,
+          "appropriate": 10321,
+          "points": 23336
+        },
+        "High": {
+          "people": 76,
+          "cases": 6626,
+          "assessed": 1313,
+          "failed": 230,
+          "restricted": 2322,
+          "over48": 1778,
+          "appropriate": 5840,
+          "points": 19878
+        }
+      }
+    },
+    "2023": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 66,
+          "cases": 4858,
+          "assessed": 951,
+          "failed": 91,
+          "restricted": 676,
+          "over48": 370,
+          "appropriate": 4263,
+          "points": 8318
+        },
+        "Over 20 hours": {
+          "people": 63,
+          "cases": 4210,
+          "assessed": 864,
+          "failed": 125,
+          "restricted": 648,
+          "over48": 376,
+          "appropriate": 3718,
+          "points": 7622
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 69,
+          "cases": 4049,
+          "assessed": 840,
+          "failed": 78,
+          "restricted": 193,
+          "over48": 17,
+          "appropriate": 3576,
+          "points": 4049
+        },
+        "Medium": {
+          "people": 69,
+          "cases": 3166,
+          "assessed": 621,
+          "failed": 72,
+          "restricted": 459,
+          "over48": 226,
+          "appropriate": 2766,
+          "points": 6332
+        },
+        "High": {
+          "people": 69,
+          "cases": 1853,
+          "assessed": 354,
+          "failed": 66,
+          "restricted": 672,
+          "over48": 503,
+          "appropriate": 1639,
+          "points": 5559
+        }
+      }
+    },
+    "2024": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 72,
+          "cases": 6240,
+          "assessed": 1276,
+          "failed": 143,
+          "restricted": 868,
+          "over48": 472,
+          "appropriate": 5478,
+          "points": 10691
+        },
+        "Over 20 hours": {
+          "people": 66,
+          "cases": 4734,
+          "assessed": 914,
+          "failed": 116,
+          "restricted": 679,
+          "over48": 377,
+          "appropriate": 4174,
+          "points": 8410
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 72,
+          "cases": 4979,
+          "assessed": 1008,
+          "failed": 96,
+          "restricted": 240,
+          "over48": 25,
+          "appropriate": 4359,
+          "points": 4979
+        },
+        "Medium": {
+          "people": 72,
+          "cases": 3863,
+          "assessed": 750,
+          "failed": 86,
+          "restricted": 587,
+          "over48": 265,
+          "appropriate": 3421,
+          "points": 7726
+        },
+        "High": {
+          "people": 72,
+          "cases": 2132,
+          "assessed": 432,
+          "failed": 77,
+          "restricted": 720,
+          "over48": 559,
+          "appropriate": 1872,
+          "points": 6396
+        }
+      }
+    },
+    "2025": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 76,
+          "cases": 6557,
+          "assessed": 1346,
+          "failed": 138,
+          "restricted": 895,
+          "over48": 501,
+          "appropriate": 5769,
+          "points": 11230
+        },
+        "Over 20 hours": {
+          "people": 76,
+          "cases": 6662,
+          "assessed": 1314,
+          "failed": 189,
+          "restricted": 1004,
+          "over48": 585,
+          "appropriate": 5925,
+          "points": 11910
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 76,
+          "cases": 5939,
+          "assessed": 1221,
+          "failed": 118,
+          "restricted": 280,
+          "over48": 24,
+          "appropriate": 5231,
+          "points": 5939
+        },
+        "Medium": {
+          "people": 76,
+          "cases": 4639,
+          "assessed": 912,
+          "failed": 122,
+          "restricted": 689,
+          "over48": 346,
+          "appropriate": 4134,
+          "points": 9278
+        },
+        "High": {
+          "people": 76,
+          "cases": 2641,
+          "assessed": 527,
+          "failed": 87,
+          "restricted": 930,
+          "over48": 716,
+          "appropriate": 2329,
+          "points": 7923
+        }
+      }
+    }
+  }
+})}) : fetch('summary.json')).then(r=>{if(!r.ok)throw Error('Missing summary');return r.json()}).then(s=>{data=s;render()}).catch(()=>{$('error').textContent='Unable to load summary.json. Open via a local web server or GitHub Pages.'});
+</script></html>
+<script>function setTheme(t){document.documentElement.dataset.theme=t;try{localStorage.setItem('avenora-theme',t)}catch(e){}document.querySelectorAll('.theme').forEach(b=>b.textContent=t==='dark'?'☀️ Light mode':'🌙 Dark mode')}let initial='light';try{initial=localStorage.getItem('avenora-theme')||'light'}catch(e){}setTheme(initial);document.querySelectorAll('.theme').forEach(b=>b.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark'));</script>

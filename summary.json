@@ -1,0 +1,710 @@
+{
+  "groups": {
+    "All|All|All": {
+      "people": 144,
+      "cases": 100000,
+      "assessed": 19843,
+      "failed": 1777,
+      "restricted": 14502,
+      "over48": 8119,
+      "appropriate": 90819,
+      "points": 174909
+    },
+    "All|All|1": {
+      "people": 144,
+      "cases": 56804,
+      "assessed": 11420,
+      "failed": 1193,
+      "restricted": 8246,
+      "over48": 4625,
+      "appropriate": 51437,
+      "points": 99369
+    },
+    "All|All|0": {
+      "people": 144,
+      "cases": 43196,
+      "assessed": 8423,
+      "failed": 584,
+      "restricted": 6256,
+      "over48": 3494,
+      "appropriate": 39382,
+      "points": 75540
+    },
+    "All|Junior|All": {
+      "people": 76,
+      "cases": 52732,
+      "assessed": 10350,
+      "failed": 1126,
+      "restricted": 7587,
+      "over48": 4225,
+      "appropriate": 46432,
+      "points": 92172
+    },
+    "All|Junior|1": {
+      "people": 76,
+      "cases": 33261,
+      "assessed": 6665,
+      "failed": 802,
+      "restricted": 4770,
+      "over48": 2681,
+      "appropriate": 29327,
+      "points": 58181
+    },
+    "All|Junior|0": {
+      "people": 76,
+      "cases": 19471,
+      "assessed": 3685,
+      "failed": 324,
+      "restricted": 2817,
+      "over48": 1544,
+      "appropriate": 17105,
+      "points": 33991
+    },
+    "All|Mid-level|All": {
+      "people": 47,
+      "cases": 32962,
+      "assessed": 6600,
+      "failed": 452,
+      "restricted": 4866,
+      "over48": 2769,
+      "appropriate": 30649,
+      "points": 57731
+    },
+    "All|Mid-level|1": {
+      "people": 47,
+      "cases": 17543,
+      "assessed": 3528,
+      "failed": 287,
+      "restricted": 2609,
+      "over48": 1463,
+      "appropriate": 16338,
+      "points": 30706
+    },
+    "All|Mid-level|0": {
+      "people": 47,
+      "cases": 15419,
+      "assessed": 3072,
+      "failed": 165,
+      "restricted": 2257,
+      "over48": 1306,
+      "appropriate": 14311,
+      "points": 27025
+    },
+    "All|Senior|All": {
+      "people": 21,
+      "cases": 14306,
+      "assessed": 2893,
+      "failed": 199,
+      "restricted": 2049,
+      "over48": 1125,
+      "appropriate": 13738,
+      "points": 25006
+    },
+    "All|Senior|1": {
+      "people": 21,
+      "cases": 6000,
+      "assessed": 1227,
+      "failed": 104,
+      "restricted": 867,
+      "over48": 481,
+      "appropriate": 5772,
+      "points": 10482
+    },
+    "All|Senior|0": {
+      "people": 21,
+      "cases": 8306,
+      "assessed": 1666,
+      "failed": 95,
+      "restricted": 1182,
+      "over48": 644,
+      "appropriate": 7966,
+      "points": 14524
+    },
+    "2023|All|All": {
+      "people": 130,
+      "cases": 30000,
+      "assessed": 5967,
+      "failed": 537,
+      "restricted": 4388,
+      "over48": 2410,
+      "appropriate": 27194,
+      "points": 52379
+    },
+    "2023|All|1": {
+      "people": 130,
+      "cases": 15289,
+      "assessed": 3065,
+      "failed": 325,
+      "restricted": 2257,
+      "over48": 1269,
+      "appropriate": 13810,
+      "points": 26810
+    },
+    "2023|All|0": {
+      "people": 130,
+      "cases": 14711,
+      "assessed": 2902,
+      "failed": 212,
+      "restricted": 2131,
+      "over48": 1141,
+      "appropriate": 13384,
+      "points": 25569
+    },
+    "2023|Junior|All": {
+      "people": 69,
+      "cases": 15881,
+      "assessed": 3101,
+      "failed": 333,
+      "restricted": 2330,
+      "over48": 1288,
+      "appropriate": 13952,
+      "points": 27757
+    },
+    "2023|Junior|1": {
+      "people": 69,
+      "cases": 9068,
+      "assessed": 1815,
+      "failed": 216,
+      "restricted": 1324,
+      "over48": 746,
+      "appropriate": 7981,
+      "points": 15940
+    },
+    "2023|Junior|0": {
+      "people": 69,
+      "cases": 6813,
+      "assessed": 1286,
+      "failed": 117,
+      "restricted": 1006,
+      "over48": 542,
+      "appropriate": 5971,
+      "points": 11817
+    },
+    "2023|Mid-level|All": {
+      "people": 43,
+      "cases": 9979,
+      "assessed": 2031,
+      "failed": 153,
+      "restricted": 1484,
+      "over48": 813,
+      "appropriate": 9268,
+      "points": 17429
+    },
+    "2023|Mid-level|1": {
+      "people": 43,
+      "cases": 4659,
+      "assessed": 957,
+      "failed": 91,
+      "restricted": 716,
+      "over48": 405,
+      "appropriate": 4333,
+      "points": 8146
+    },
+    "2023|Mid-level|0": {
+      "people": 43,
+      "cases": 5320,
+      "assessed": 1074,
+      "failed": 62,
+      "restricted": 768,
+      "over48": 408,
+      "appropriate": 4935,
+      "points": 9283
+    },
+    "2023|Senior|All": {
+      "people": 18,
+      "cases": 4140,
+      "assessed": 835,
+      "failed": 51,
+      "restricted": 574,
+      "over48": 309,
+      "appropriate": 3974,
+      "points": 7193
+    },
+    "2023|Senior|1": {
+      "people": 18,
+      "cases": 1562,
+      "assessed": 293,
+      "failed": 18,
+      "restricted": 217,
+      "over48": 118,
+      "appropriate": 1496,
+      "points": 2724
+    },
+    "2023|Senior|0": {
+      "people": 18,
+      "cases": 2578,
+      "assessed": 542,
+      "failed": 33,
+      "restricted": 357,
+      "over48": 191,
+      "appropriate": 2478,
+      "points": 4469
+    },
+    "2024|All|All": {
+      "people": 137,
+      "cases": 33430,
+      "assessed": 6601,
+      "failed": 547,
+      "restricted": 4860,
+      "over48": 2764,
+      "appropriate": 30389,
+      "points": 58431
+    },
+    "2024|All|1": {
+      "people": 137,
+      "cases": 19037,
+      "assessed": 3791,
+      "failed": 383,
+      "restricted": 2739,
+      "over48": 1514,
+      "appropriate": 17222,
+      "points": 33220
+    },
+    "2024|All|0": {
+      "people": 137,
+      "cases": 14393,
+      "assessed": 2810,
+      "failed": 164,
+      "restricted": 2121,
+      "over48": 1250,
+      "appropriate": 13167,
+      "points": 25211
+    },
+    "2024|Junior|All": {
+      "people": 72,
+      "cases": 17476,
+      "assessed": 3437,
+      "failed": 347,
+      "restricted": 2477,
+      "over48": 1388,
+      "appropriate": 15403,
+      "points": 30462
+    },
+    "2024|Junior|1": {
+      "people": 72,
+      "cases": 10974,
+      "assessed": 2190,
+      "failed": 259,
+      "restricted": 1547,
+      "over48": 849,
+      "appropriate": 9652,
+      "points": 19101
+    },
+    "2024|Junior|0": {
+      "people": 72,
+      "cases": 6502,
+      "assessed": 1247,
+      "failed": 88,
+      "restricted": 930,
+      "over48": 539,
+      "appropriate": 5751,
+      "points": 11361
+    },
+    "2024|Mid-level|All": {
+      "people": 45,
+      "cases": 11130,
+      "assessed": 2166,
+      "failed": 136,
+      "restricted": 1682,
+      "over48": 985,
+      "appropriate": 10358,
+      "points": 19514
+    },
+    "2024|Mid-level|1": {
+      "people": 45,
+      "cases": 6126,
+      "assessed": 1172,
+      "failed": 90,
+      "restricted": 917,
+      "over48": 511,
+      "appropriate": 5698,
+      "points": 10730
+    },
+    "2024|Mid-level|0": {
+      "people": 45,
+      "cases": 5004,
+      "assessed": 994,
+      "failed": 46,
+      "restricted": 765,
+      "over48": 474,
+      "appropriate": 4660,
+      "points": 8784
+    },
+    "2024|Senior|All": {
+      "people": 20,
+      "cases": 4824,
+      "assessed": 998,
+      "failed": 64,
+      "restricted": 701,
+      "over48": 391,
+      "appropriate": 4628,
+      "points": 8455
+    },
+    "2024|Senior|1": {
+      "people": 20,
+      "cases": 1937,
+      "assessed": 429,
+      "failed": 34,
+      "restricted": 275,
+      "over48": 154,
+      "appropriate": 1872,
+      "points": 3389
+    },
+    "2024|Senior|0": {
+      "people": 20,
+      "cases": 2887,
+      "assessed": 569,
+      "failed": 30,
+      "restricted": 426,
+      "over48": 237,
+      "appropriate": 2756,
+      "points": 5066
+    },
+    "2025|All|All": {
+      "people": 144,
+      "cases": 36570,
+      "assessed": 7275,
+      "failed": 693,
+      "restricted": 5254,
+      "over48": 2945,
+      "appropriate": 33236,
+      "points": 64099
+    },
+    "2025|All|1": {
+      "people": 144,
+      "cases": 22478,
+      "assessed": 4564,
+      "failed": 485,
+      "restricted": 3250,
+      "over48": 1842,
+      "appropriate": 20405,
+      "points": 39339
+    },
+    "2025|All|0": {
+      "people": 144,
+      "cases": 14092,
+      "assessed": 2711,
+      "failed": 208,
+      "restricted": 2004,
+      "over48": 1103,
+      "appropriate": 12831,
+      "points": 24760
+    },
+    "2025|Junior|All": {
+      "people": 76,
+      "cases": 19375,
+      "assessed": 3812,
+      "failed": 446,
+      "restricted": 2780,
+      "over48": 1549,
+      "appropriate": 17077,
+      "points": 33953
+    },
+    "2025|Junior|1": {
+      "people": 76,
+      "cases": 13219,
+      "assessed": 2660,
+      "failed": 327,
+      "restricted": 1899,
+      "over48": 1086,
+      "appropriate": 11694,
+      "points": 23140
+    },
+    "2025|Junior|0": {
+      "people": 76,
+      "cases": 6156,
+      "assessed": 1152,
+      "failed": 119,
+      "restricted": 881,
+      "over48": 463,
+      "appropriate": 5383,
+      "points": 10813
+    },
+    "2025|Mid-level|All": {
+      "people": 47,
+      "cases": 11853,
+      "assessed": 2403,
+      "failed": 163,
+      "restricted": 1700,
+      "over48": 971,
+      "appropriate": 11023,
+      "points": 20788
+    },
+    "2025|Mid-level|1": {
+      "people": 47,
+      "cases": 6758,
+      "assessed": 1399,
+      "failed": 106,
+      "restricted": 976,
+      "over48": 547,
+      "appropriate": 6307,
+      "points": 11830
+    },
+    "2025|Mid-level|0": {
+      "people": 47,
+      "cases": 5095,
+      "assessed": 1004,
+      "failed": 57,
+      "restricted": 724,
+      "over48": 424,
+      "appropriate": 4716,
+      "points": 8958
+    },
+    "2025|Senior|All": {
+      "people": 21,
+      "cases": 5342,
+      "assessed": 1060,
+      "failed": 84,
+      "restricted": 774,
+      "over48": 425,
+      "appropriate": 5136,
+      "points": 9358
+    },
+    "2025|Senior|1": {
+      "people": 21,
+      "cases": 2501,
+      "assessed": 505,
+      "failed": 52,
+      "restricted": 375,
+      "over48": 209,
+      "appropriate": 2404,
+      "points": 4369
+    },
+    "2025|Senior|0": {
+      "people": 21,
+      "cases": 2841,
+      "assessed": 555,
+      "failed": 32,
+      "restricted": 399,
+      "over48": 216,
+      "appropriate": 2732,
+      "points": 4989
+    }
+  },
+  "extra": {
+    "All": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 76,
+          "cases": 17655,
+          "assessed": 3573,
+          "failed": 372,
+          "restricted": 2439,
+          "over48": 1343,
+          "appropriate": 15510,
+          "points": 30239
+        },
+        "Over 20 hours": {
+          "people": 76,
+          "cases": 15606,
+          "assessed": 3092,
+          "failed": 430,
+          "restricted": 2331,
+          "over48": 1338,
+          "appropriate": 13817,
+          "points": 27942
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 76,
+          "cases": 14967,
+          "assessed": 3069,
+          "failed": 292,
+          "restricted": 713,
+          "over48": 66,
+          "appropriate": 13166,
+          "points": 14967
+        },
+        "Medium": {
+          "people": 76,
+          "cases": 11668,
+          "assessed": 2283,
+          "failed": 280,
+          "restricted": 1735,
+          "over48": 837,
+          "appropriate": 10321,
+          "points": 23336
+        },
+        "High": {
+          "people": 76,
+          "cases": 6626,
+          "assessed": 1313,
+          "failed": 230,
+          "restricted": 2322,
+          "over48": 1778,
+          "appropriate": 5840,
+          "points": 19878
+        }
+      }
+    },
+    "2023": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 66,
+          "cases": 4858,
+          "assessed": 951,
+          "failed": 91,
+          "restricted": 676,
+          "over48": 370,
+          "appropriate": 4263,
+          "points": 8318
+        },
+        "Over 20 hours": {
+          "people": 63,
+          "cases": 4210,
+          "assessed": 864,
+          "failed": 125,
+          "restricted": 648,
+          "over48": 376,
+          "appropriate": 3718,
+          "points": 7622
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 69,
+          "cases": 4049,
+          "assessed": 840,
+          "failed": 78,
+          "restricted": 193,
+          "over48": 17,
+          "appropriate": 3576,
+          "points": 4049
+        },
+        "Medium": {
+          "people": 69,
+          "cases": 3166,
+          "assessed": 621,
+          "failed": 72,
+          "restricted": 459,
+          "over48": 226,
+          "appropriate": 2766,
+          "points": 6332
+        },
+        "High": {
+          "people": 69,
+          "cases": 1853,
+          "assessed": 354,
+          "failed": 66,
+          "restricted": 672,
+          "over48": 503,
+          "appropriate": 1639,
+          "points": 5559
+        }
+      }
+    },
+    "2024": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 72,
+          "cases": 6240,
+          "assessed": 1276,
+          "failed": 143,
+          "restricted": 868,
+          "over48": 472,
+          "appropriate": 5478,
+          "points": 10691
+        },
+        "Over 20 hours": {
+          "people": 66,
+          "cases": 4734,
+          "assessed": 914,
+          "failed": 116,
+          "restricted": 679,
+          "over48": 377,
+          "appropriate": 4174,
+          "points": 8410
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 72,
+          "cases": 4979,
+          "assessed": 1008,
+          "failed": 96,
+          "restricted": 240,
+          "over48": 25,
+          "appropriate": 4359,
+          "points": 4979
+        },
+        "Medium": {
+          "people": 72,
+          "cases": 3863,
+          "assessed": 750,
+          "failed": 86,
+          "restricted": 587,
+          "over48": 265,
+          "appropriate": 3421,
+          "points": 7726
+        },
+        "High": {
+          "people": 72,
+          "cases": 2132,
+          "assessed": 432,
+          "failed": 77,
+          "restricted": 720,
+          "over48": 559,
+          "appropriate": 1872,
+          "points": 6396
+        }
+      }
+    },
+    "2025": {
+      "overtime": {
+        "20 hours or less": {
+          "people": 76,
+          "cases": 6557,
+          "assessed": 1346,
+          "failed": 138,
+          "restricted": 895,
+          "over48": 501,
+          "appropriate": 5769,
+          "points": 11230
+        },
+        "Over 20 hours": {
+          "people": 76,
+          "cases": 6662,
+          "assessed": 1314,
+          "failed": 189,
+          "restricted": 1004,
+          "over48": 585,
+          "appropriate": 5925,
+          "points": 11910
+        }
+      },
+      "complexity": {
+        "Low": {
+          "people": 76,
+          "cases": 5939,
+          "assessed": 1221,
+          "failed": 118,
+          "restricted": 280,
+          "over48": 24,
+          "appropriate": 5231,
+          "points": 5939
+        },
+        "Medium": {
+          "people": 76,
+          "cases": 4639,
+          "assessed": 912,
+          "failed": 122,
+          "restricted": 689,
+          "over48": 346,
+          "appropriate": 4134,
+          "points": 9278
+        },
+        "High": {
+          "people": 76,
+          "cases": 2641,
+          "assessed": 527,
+          "failed": 87,
+          "restricted": 930,
+          "over48": 716,
+          "appropriate": 2329,
+          "points": 7923
+        }
+      }
+    }
+  }
+}
