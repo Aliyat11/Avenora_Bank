@@ -109,3 +109,29 @@ These numerical relationships are deliberately planted simulation assumptions. T
 
 Any additional generation mechanisms must be documented before dataset generation and analysis.
 
+
+## Additional Generation Mechanisms
+
+- Annual case closures are distributed randomly across 12 months using equal monthly probabilities.
+- Staffing increases by seven analysts each year, with existing analysts retained.
+- Seniority is assigned randomly using the documented 50/30/20 probabilities and remains fixed during the simulation.
+- Initial experience ranges are 1-18 months for juniors, 19-48 for mid-level analysts and 49-120 for seniors. Experience increases over time.
+- Monthly cases are allocated using random lognormal weights (mean 0, sigma 0.25).
+- Case complexity is assigned independently using the documented probabilities.
+- Monthly workload is the sum of completed case complexity points (1, 2 and 3).
+- Overtime is calculated as 6 + 0.9 x (workload - 30), plus normally distributed noise (mean 0, standard deviation 5). Results are rounded and limited to 0-40 hours.
+- Monthly training is randomly assigned between 0 and 12 hours.
+- Training records are missing in approximately 2% of analyst-months, but underlying training still influences simulated QA outcomes.
+- Escalation decision accuracy is 88% for juniors, 93% for mid-level analysts and 96% for seniors.
+- Account restriction probabilities are 5%, 15% and 35% for low, medium and high complexity cases respectively.
+- Restriction duration is randomly assigned between 1 hour and the investigation duration in hours.
+- Closure dates are randomly distributed within each month. Investigation start dates are calculated by subtracting case duration.
+- The simulation period refers to closure dates; some investigations may begin before January 2023.
+- Annual case closures are used as a proxy for investigation demand. Open investigations and actual backlogs are not modelled.
+- Escalation appropriateness represents a simulated independent assessment, not an actual compliance review.
+- The 3.6 million customer anchor is a company-level parameter, not a generated customer population.
+- Target achievement does not directly influence QA outcomes.
+
+All additional mechanisms are fictional modelling assumptions documented before generation and analysis.
+
+
